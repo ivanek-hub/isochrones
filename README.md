@@ -23,6 +23,9 @@ e.g. *Z002t6.7R.imfsalp*.
 - the IMF1.35 directory, which contains the gzipped IMF-integrated spectrum
 of each isochrone assuming a top-heavy IMF with alpha=-1.35.
 
+- the IMF_MIN10 directory, which contains IMF-integrated spectra of each isochrone,
+but with minimum mass 10 M_solar.
+
 - directory *docs*: 
 contains file *manual.pdf*, the paper (Hubeny & Heap, 2023, arXiv:2309.01024)),
 serving as a detailed user's guide to the presented spectral libraries.
